@@ -272,7 +272,7 @@ The final output should include:
 
 Recommended final filename:
 
-- `金芝羽_毕业答辩_V1.pptx`
+- `<student-name>_毕业答辩_V1.pptx`
 
 If the user provides another naming convention, follow it.
 
