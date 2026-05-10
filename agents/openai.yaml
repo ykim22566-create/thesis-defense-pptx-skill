@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thesis Defense PPTX"
+  short_description: "Thesis defense outline-to-PPTX workflow"
+  default_prompt: "Use $thesis-defense-pptx to turn my final thesis docx into an approved outline, an approved design plan, and a final editable defense PPTX."
